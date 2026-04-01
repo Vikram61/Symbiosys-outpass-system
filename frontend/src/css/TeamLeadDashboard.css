@@ -1,0 +1,265 @@
+/* Page */
+.dashboard-page {
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+/* Top bar */
+.top-bar {
+  background: #b7d3a8;
+  height: 120px;
+  padding: 20px 40px;
+}
+
+.logo {
+  height: 60px;
+}
+
+/* Main blue card */
+.main-card {
+  background: #a9c2e8;
+  margin: 30px;
+  padding: 40px;
+  border-radius: 25px;
+  min-height: 75vh;
+}
+
+/* Welcome */
+.welcome-text {
+  font-size: 36px;
+  font-weight: 400;
+}
+
+/* Logout */
+.logout-btn {
+  background: #ffb3a7;
+  border-radius: 10px;
+  padding: 8px 20px;
+  border: none;
+}
+
+/* Table */
+.table-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.custom-table {
+  background: white;
+  border-collapse: collapse;
+  min-width: 70%;
+  border-radius: 25px;
+}
+
+.custom-table th,
+.custom-table td {
+  border: 1px solid black;
+  padding: 8px 12px;
+  text-align: center;
+}
+
+.custom-table th {
+  font-weight: 500;
+}
+
+/* Actions */
+.action-group {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+}
+
+.pill {
+  border-radius: 20px;
+  padding: 4px 10px;
+  border: none;
+  font-size: 14px;
+}
+
+.accept {
+  background: #9cff9c;
+}
+
+.reject {
+  background: #ff6b6b;
+}
+
+/* Status */
+.status.approved {
+  color: green;
+  font-weight: bold;
+}
+
+.status.rejected {
+  color: red;
+  font-weight: bold;
+}
+/* Table responsiveness */
+.table-responsive {
+  overflow-x: auto;
+}
+
+/* Better table width */
+.custom-table {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* Reason column */
+.reason-cell {
+  max-width: 220px;
+  white-space: normal;
+  word-break: break-word;
+}
+
+/* Status pills */
+.status {
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.status.approved {
+  color: green;
+}
+
+.status.rejected {
+  color: red;
+}
+
+/* Badge spacing */
+.badge {
+  font-size: 13px;
+  padding: 4px 8px;
+}
+
+/* Action buttons */
+.pill {
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.pill:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+@media (max-width: 576px) {
+  .custom-table,
+  .custom-table thead,
+  .custom-table tbody,
+  .custom-table th,
+  .custom-table td,
+  .custom-table tr {
+    display: block;
+    width: 100%;
+  }
+
+  /* Hide table header */
+  .custom-table thead {
+    display: none;
+  }
+
+  /* Each row becomes a card */
+  .custom-table tr {
+    background: #ffffff;
+    margin-bottom: 16px;
+    border-radius: 12px;
+    padding: 12px;
+    border: 1px solid #ccc;
+  }
+
+  .custom-table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 0;
+    border: none;
+    text-align: left;
+  }
+
+  /* Label before each value */
+  .custom-table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #333;
+    flex: 1;
+  }
+
+  .custom-table td > * {
+    flex: 1;
+    text-align: right;
+  }
+
+  /* Center action buttons */
+  .action-group {
+    justify-content: flex-end;
+  }
+}
+/* Mobile table → card layout */
+@media (max-width: 768px) {
+  .custom-table thead {
+    display: none;
+  }
+
+  .custom-table,
+  .custom-table tbody,
+  .custom-table tr,
+  .custom-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .custom-table tr {
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 12px;
+    background: #fff;
+  }
+
+  .custom-table td {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border: none;
+    text-align: left;
+  }
+
+  .custom-table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #333;
+    margin-right: 12px;
+  }
+
+  .action-group {
+    justify-content: flex-end;
+  }
+
+  .status-badge {
+    font-weight: bold;
+  }
+}
+
+/* Status colors */
+.status-badge.approved {
+  color: green;
+}
+
+.status-badge.rejected {
+  color: red;
+}
+.status-badge.approved {
+  color: green;
+  font-weight: bold;
+}
+
+.status-badge.rejected {
+  color: red;
+  font-weight: bold;
+}
+
+.status-badge.pending {
+  color: orange;
+  font-weight: bold;
+}

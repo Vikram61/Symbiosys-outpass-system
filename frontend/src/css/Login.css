@@ -1,0 +1,31 @@
+body {
+      font-family: 'Nunito', sans-serif;
+    }
+.header-bg {
+    background: #ADCC98;
+    height: 128px;
+}
+.card-bg {
+    background: #9BB6E3;
+    border-radius: 20px;
+}
+.input-box {
+    height: 45px;
+    border-radius: 10px;
+}
+.btn-signin {
+    background-color: #279A27;
+    height: 51px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 20px;
+}
+.header-img{
+    width: 200px;
+}
+
+@media (max-width: 768px) {
+    .header-img{
+        
+        width: 150px;
+}}

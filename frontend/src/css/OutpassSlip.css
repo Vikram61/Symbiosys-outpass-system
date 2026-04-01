@@ -1,0 +1,33 @@
+@media print {
+  /* Clamp the page to only the slip's content */
+  html, body {
+    height: auto !important;
+    overflow: hidden !important;
+  }
+
+  body * {
+    visibility: hidden;
+  }
+
+  .print-container,
+  .print-container * {
+    visibility: visible;
+  }
+
+  .print-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  /* Force only one page */
+  @page {
+    margin: 10mm;
+    size: auto;
+  }
+}

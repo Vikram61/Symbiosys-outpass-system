@@ -1,0 +1,189 @@
+* {
+  font-family: 'Nunito', sans-serif;
+}
+
+.employee-dashboard {
+  background: #ffffff;
+  min-height: 100vh;
+}
+
+/* Wrapper */
+.dashboard-wrapper {
+  width: 100%;
+  max-width: 1194px;
+}
+
+/* Header */
+.dashboard-header {
+  background: #adcc98;
+  height: auto;
+  padding: 15px 0;
+  
+}
+
+.dashboard-logo {
+  width: 200px;
+}
+
+/* Card */
+.dashboard-card {
+  background: #9bb6e3;
+  border-radius: 20px;
+  padding: 30px 20px;
+  margin-top: 25px;
+}
+
+/* Welcome */
+.welcome-text {
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+/* Form */
+.outpass-form label {
+  font-size: 18px;
+}
+
+/* Submit */
+.submit-btn {
+  width: 100%;
+  max-width: 500px;
+  height: 50px;
+  border-radius: 10px;
+  font-size: 18px;
+}
+
+/* Status colors */
+.status-approved {
+  color: green;
+  font-weight: bold;
+}
+
+.status-rejected {
+  color: red;
+  font-weight: bold;
+}
+
+.status-pending {
+  color: orange;
+  font-weight: bold;
+}
+
+/* 🔹 Mobile adjustments */
+@media (max-width: 768px) {
+  .welcome-text {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .dashboard-logo {
+    width: 150px;
+  }
+
+  .outpass-form label {
+    text-align: left !important;
+  }
+}
+.drop{
+    max-width: 500px;
+    /* width: 100%; */
+    /* display: flex; */
+    justify-self: center;
+}
+.outform{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+}
+.outform input {
+  width: 300px;
+  width: 100%;
+
+}
+.outform textarea{
+  width: 300px;
+  width: 100%;
+}
+/* Overall form card */
+.outpass-form {
+  background: #ffffff;
+  padding: 30px 25px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Labels */
+.outpass-form label {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Inputs & textarea */
+.outpass-form .form-control,
+.outpass-form .form-select {
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 15px;
+}
+
+/* Textarea height */
+.outpass-form textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+/* Dropdown spacing */
+.outpass-form .drop {
+  margin-top: 5px;
+}
+
+/* Submit button */
+.submit-btn {
+  padding: 10px 30px;
+  font-size: 16px;
+  border-radius: 6px;
+  min-width: 150px;
+}
+
+/* Disabled button */
+.submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Desktop spacing */
+@media (min-width: 992px) {
+  .outpass-form {
+    padding: 40px;
+  }
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .outpass-form {
+    padding: 25px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .outpass-form {
+    padding: 20px;
+  }
+
+  .outpass-form label {
+    text-align: left !important;
+  }
+
+  .submit-btn {
+    width: 100%;
+  }
+}
+textarea {
+  resize: none;
+}
+.txt{
+  resize: none;
+}
